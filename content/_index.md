@@ -33,7 +33,7 @@ sections:
           description: >
             _Final GPA: 3.84 / 4.0_
             <ul style="margin-left:0; padding-left:0; list-style-position: inside">
-              <li><a href="https://repositorio.ufscar.br/items/e9bbed52-f134-4c3a-88ab-fe6ef5e3fdb1" target="_blank" rel="noopener noreferrer">"Scene-conditioned generative replay for continual pedestrian trajectory prediction: an exploration across heterogeneous urban scenarios''<\a>, supervised by Dr. Tiago A. Almeida</li>
+              <li><a href="https://repositorio.ufscar.br/items/e9bbed52-f134-4c3a-88ab-fe6ef5e3fdb1" target="_blank" rel="noopener noreferrer">"Scene-conditioned generative replay for continual pedestrian trajectory prediction: an exploration across heterogeneous urban scenarios''</a>, supervised by Dr. Tiago A. Almeida</li>
               <li><a href="https://www.ppgcc.ufscar.br/pt-br" target="_blank">Graduate Program in Computer Science</a>, machine learning (ML) and natural language processing (NLP) thematic track, <a href="https://lasid.dcomp.ufscar.br/" target="_blank">Intelligent Systems and Data Science Laboratory</a></li>
             </ul>
         - title: BSc in Computer Science
