@@ -10,7 +10,7 @@ last_name: Vargas Volpon Berto
 superuser: true
 
 # Role/position
-role: MSc student in Computer Science
+role: BSc & MSc in Computer Science
 
 # Organizations/Affiliations
 organizations:
